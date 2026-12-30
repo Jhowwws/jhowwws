@@ -8,15 +8,8 @@ No dia a dia trabalho com suporte, infraestrutura, redes e documentação de TI,
 
 **Stack:** PHP | MySQL | JavaScript | HTML | CSS | Git | Power BI | Linux | Redes
 
-<div>
-  <a href="https://github.com/jhowwws">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jhowwws&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhowwws&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-
 ### Me encontra por aqui
 
-<div>
-  <a href="https://www.linkedin.com/in/johnathaf" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/__ssilva" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
+- [GitHub](https://github.com/Jhowwws)
+- [LinkedIn](https://www.linkedin.com/in/johnathaf)
+- [Instagram](https://instagram.com/__ssilva)
